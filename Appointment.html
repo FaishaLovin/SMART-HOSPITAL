@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Appointments</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Hospital</h1>
+        <p>Appointment Management</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="patient.html">Patient</a>
+        <a href="doctor.html">Doctor</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>book an appointment</h2>
+
+            <form id="appointmentForm">
+
+                <label>patient Name</label>
+                <input type="text" id="patientName">
+
+                <label>Department</label>
+                <select id="department">
+                    <option value="select Department"></option>
+                    <option>General Medicine</option>
+                    <option>cardiology</option>
+                    <option>pediatrics</option>
+                    <option>Dental</option>
+                </select>
+
+                <label>Doctor</label>
+                <input type="text" id="doctor">
+
+                <label>Date</label>
+                <input type="date" id="appointment date">
+
+                <label>Time</label>
+                <input type="time" id="appointment time">
+
+                <button type="submit" >Book Appointment</button>
+              </form>
+        </section>
+
+        <selection id="appointment result"></selection>
+
+         </main>
+
+         <footer>
+            <p>$copy; 2026 Smart Hospital Management System</p>
+         </footer>
+
+         <script src="script.js" ></script>
+</body>
+</html>

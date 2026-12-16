@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart hospital management system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+ <header>
+    <h1>smart hospital</h1>
+    <p>Hospital management system</p>
+ </header>
+
+ <!-- NAVIGATION-->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="patient.html">patients</a>
+    <a href="doctor.html">Doctors</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="billing.html">Billings</a>
+    <a href="prescription.html">Prescriptions</a>
+  </nav>
+
+  <!--- MAIN CONTENT -->
+  <main>
+
+    <!-- WELCOME SECTION -->
+     <section class="welcome">
+        <h2>welcome to smart hospital</h2>
+
+    <p>
+manages patients,appointments,prescriptions,
+biils and hospital services in one system
+    </p>
+    </section>
+
+    <! -- LOGIN SECTION -->
+    <section class="login">
+
+        <h2>login</h2>
+
+        <form id="login form">
+            <label for="user name">
+                username
+            </label>
+
+            <input
+            type="text"
+            id="username"
+            placeholder="Enter username"
+            required
+            >
+
+            <label for="password">
+                password
+            </label>
+
+            <input
+            type="password"
+            id="password"
+            placeholder="Enter password"
+            required
+            >
+
+            <label for="user Type">
+                login As
+            </label>
+
+            <select id="user Type">
+
+                <option value="patient">
+                    patient
+                </option>
+
+                <option value="doctor">
+                    Doctor
+                </option>
+
+                <option value="admin">
+                    Administrator
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Log in
+            </button>
+
+        </form>
+
+    </section>
+    <!-- SERVICES-->
+     <section class="services">
+
+        <h2>our services</h2>
+
+        <div class="service- container">
+
+            <div class="services">
+                <h3>Appointments</h3>
+                <p>
+                    Book and manage appointments
+                </p>
+            </div>
+
+            <div class="service">
+                <h3>prescriptions</h3>
+                <p>
+                    Manage patient prescription
+                </p>
+            </div>
+
+            <div class="services">
+                <h3>Billing</h3>
+                <p>
+                    manage hospital bills and payments.
+                </p>
+            </div>
+        </div>
+     </section>
+
+  </main>
+
+  <!-- FOOTER -->
+   <footer>
+    
+    <p>
+        $copy; 2026 Smart Hospital Management System
+    </p>
+
+    <p>
+        Contact: info@smarthospital.com
+    </p>
+   </footer>
+
+   <!-- JAVASCRIPT-->
+    <script src="script.js"></script>
+    
+</body>
+</html>

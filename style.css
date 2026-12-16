@@ -1,0 +1,243 @@
+/*======================
+SMART HOSPITAL
+=====================*/
+/*Remove default spacing*/
+html {
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body*/
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(45deg, rgb(22, 158, 182), rgb(195, 235, 53), green);
+    color: black;
+    visibility: transparent;
+    background-color: transparent;
+    line-height: 1.6;
+}
+
+/*======================
+ HEADER
+ ======================*/
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 6px;
+}
+
+/*====================
+ NAVIGATION
+ ====================*/
+
+nav {
+    background-color: #075e68;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/*===================
+ MAIN CONTENT
+ ===================*/
+
+main {
+    width: 80%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/*===================
+ HERO SECTION
+ ===================*/
+
+.hero {
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0 0 0 0.1);
+}
+
+.hero h2 {
+    color: #087f8c;
+    margin-bottom: 15px;
+}
+
+/*=================
+ CARDS
+ =================*/
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 0 2px 8px rgba (0 0 0 0.1);
+}
+
+.card h2,
+.card h3 {
+    color: #087f8c;
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #087f8c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/*===================
+    LOGIN
+    ===================*/
+
+.login {
+    background-color: rgb(230, 250, 182);
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto 30px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0 0 0 0.1);
+    text-transform: capitalize;
+}
+
+.login h2 {
+    text-align: center;
+    color: #087f8c;
+    margin-bottom: 20px;
+}
+
+/*====================
+    FORMS
+    ====================*/
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #075e68;
+}
+
+/*====================
+    TABLES
+    ====================*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background-color: #087f8c;
+    color: white;
+}
+
+tr.nth-child {
+    background: color #111;
+}
+
+/*=====================
+    APPOINTMENTS
+    =====================*/
+
+#appointmentResult {
+    margin-top: 20px;
+}
+
+#appointmentResult.card {
+    border-left: 5px solid #087f8c;
+}
+
+/*=====================
+    RECEIPT
+    =====================*/
+
+.receipt {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0 0 0 0.1);
+}
+
+.receipt h2 {
+    text-align: center;
+    color: #087f8c;
+    margin-bottom: 20px;
+}
+
+.receipt p {
+    margin: 10px 0;
+}
+
+/*PAID STATUS*/
+
+.paid {
+    color: green;
+    font-weight: bold;
+}
+
+/*========================
+    FOOTER
+    ==============

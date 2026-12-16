@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Hospital</h1>
+        <p>Administrator Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="patient.html">Patient</a>
+        <a href="Doctor.html">Doctor</a>
+        <a href="Admin.html">Admin</a>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h2>Administrator Dashboard</h2>
+            <p>Manage Hospital Operation.</p>
+        </section>
+
+        <section class="grid">
+
+            <div class="card">
+                <h3>patients</h3>
+                <p>manage registered patients.</p>
+                <button onclick="registerpatient()">registerpatient</button>
+            </div>
+
+            <div class="card">
+                <h3>Doctors</h3>
+                <p>manage hospital doctors.</p>
+                <button onclick="addDoctor ()">Add Doctor</button>
+            </div>
+
+            <div class="card">
+                <h3>Appointments</h3>
+                <p>manage appointments.</p>
+                <a href="appointments.html">View Appointments</a>
+            </div>
+
+            <div class="card">
+                <h3>payments</h3>
+                <p>manage hospital payments.</p>
+                <a href="billing.html">View payments</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>$copy;2026 Smart Hospital Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
